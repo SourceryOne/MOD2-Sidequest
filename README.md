@@ -1,2 +1,12 @@
 # MOD2-Sidequest
 My tumble down the Hagiwo MOD2 rabbithole, and my contributions to it.
+
+wip
+All things MOD2 related from the video:
+https://github.com/kurogedelic/MOD2_Apps
+https://github.com/modulove/MOD2
+https://github.com/wgd-modular/MOD2
+https://wgdmodular.de/module/melon/
+
+Paid post to get the Gerber files:
+https://www.patreon.com/hagiwo/posts/mod2-rp2350-drum-129202662
