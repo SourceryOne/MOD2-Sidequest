@@ -10,3 +10,7 @@ https://wgdmodular.de/module/melon/
 
 Paid post to get the Gerber files:
 https://www.patreon.com/hagiwo/posts/mod2-rp2350-drum-129202662
+
+RP2350 links:
+https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html
+https://s.click.aliexpress.com/e/_c3YyeRkN
