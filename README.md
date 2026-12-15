@@ -1,6 +1,7 @@
 # MOD2-Sidequest
 My tumble down the Hagiwo MOD2 rabbithole, and my contributions to it.
 
+My only real contribution to the MOD2 is the front panels and "my" own firmware the Stutter.
 wip
 All things MOD2 related from the video:
 https://github.com/kurogedelic/MOD2_Apps
