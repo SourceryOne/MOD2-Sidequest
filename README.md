@@ -14,7 +14,7 @@ https://github.com/wgd-modular/MOD2
 https://wgdmodular.de/module/melon/
 
 
-Paid post to get the Gerber files:
+Paid post to get the Gerber and component placement files for the PCB:
 https://www.patreon.com/hagiwo/posts/mod2-rp2350-drum-129202662
 
 
